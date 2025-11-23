@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\Test\\testProject\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|d:\\project\\test\\testproject\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|d:\\project\\test\\testproject\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|d:\\project\\test\\testproject\\backend\\backend\\controllers\\submissionscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|solutionrelative:backend\\controllers\\submissionscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|d:\\project\\test\\testproject\\backend\\backend\\services\\iattachmentstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|solutionrelative:backend\\services\\iattachmentstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|d:\\project\\test\\testproject\\backend\\backend\\services\\attachmentstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68AFD0C2-B1DD-4F69-B47B-540D4AC9446C}|backend\\backend.csproj|solutionrelative:backend\\services\\attachmentstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\Test\\testProject\\backend\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\appsettings.json",
+              "ToolTip": "D:\\Project\\Test\\testProject\\backend\\backend\\appsettings.json",
+              "RelativeToolTip": "backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T13:14:49.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\Test\\testProject\\backend\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\Program.cs",
+              "ToolTip": "D:\\Project\\Test\\testProject\\backend\\backend\\Program.cs",
+              "RelativeToolTip": "backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:01:25.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttachmentStorage.cs",
+              "DocumentMoniker": "D:\\Project\\Test\\testProject\\backend\\backend\\Services\\AttachmentStorage.cs",
+              "RelativeDocumentMoniker": "backend\\Services\\AttachmentStorage.cs",
+              "ToolTip": "D:\\Project\\Test\\testProject\\backend\\backend\\Services\\AttachmentStorage.cs",
+              "RelativeToolTip": "backend\\Services\\AttachmentStorage.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwFAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:42:00.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SubmissionsController .cs",
+              "DocumentMoniker": "D:\\Project\\Test\\testProject\\backend\\backend\\Controllers\\SubmissionsController .cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\SubmissionsController .cs",
+              "ToolTip": "D:\\Project\\Test\\testProject\\backend\\backend\\Controllers\\SubmissionsController .cs",
+              "RelativeToolTip": "backend\\Controllers\\SubmissionsController .cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAArwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:37:45.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAttachmentStorage.cs",
+              "DocumentMoniker": "D:\\Project\\Test\\testProject\\backend\\backend\\Services\\IAttachmentStorage.cs",
+              "RelativeDocumentMoniker": "backend\\Services\\IAttachmentStorage.cs",
+              "ToolTip": "D:\\Project\\Test\\testProject\\backend\\backend\\Services\\IAttachmentStorage.cs",
+              "RelativeToolTip": "backend\\Services\\IAttachmentStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:36:47.248Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
